@@ -1,19 +1,27 @@
 {
-  "latest_version": "3.0.2",
+  "latest_version": "3.1.0",
   "firmware": {
     "pro": {
       "c3": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/pro_c3_v3.0.1.bin",
-      "c2": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/pro_c2_v3.0.2.bin",
+      "c2": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/pro_c2_v3.1.0.bin",
       "c3_version": "3.0.1",
-      "c2_version": "3.0.2",
+      "c2_version": "3.1.0",
       "c3_flag": false,
-      "c2_flag": true
+      "c2_flag": false
     },
     "standard": {
       "c3": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/std_c3_v3.0.2.bin",
       "c2": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/std_c2_v3.0.1.bin",
       "c3_version": "3.0.2",
       "c2_version": "3.0.1",
+      "c3_flag": false,
+      "c2_flag": false
+    },
+    "bplus": {
+      "c3": "",
+      "c2": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/bplus_c2_vBLINE5.0.bin",
+      "c3_version": "",
+      "c2_version": "C2-BLINE5.0",
       "c3_flag": false,
       "c2_flag": false
     }

@@ -29,6 +29,18 @@
       "chip_type": "c2",
       "versions": [
         {
+          "version": "3.1.0",
+          "url": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/pro_c2_v3.1.0.bin",
+          "release_date": "2026-12-15",
+          "notes": "timer2 separate spectrum (T2C)"
+        },
+        {
+          "version": "3.0.2",
+          "url": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/pro_c2_v3.0.2.bin",
+          "release_date": "2026-10-06",
+          "notes": "sunrise target brightness fix"
+        },
+        {
           "version": "2.0.2",
           "url": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/pro_c2_v2.0.2.bin",
           "release_date": "2026-02-24",
@@ -129,6 +141,18 @@
           "url": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/pro_btn_c2_v2.1.0.bin",
           "release_date": "2026-02-20",
           "notes": "Initial button controller release"
+        }
+      ]
+    },
+    {
+      "device_type": "bplus",
+      "chip_type": "c2",
+      "versions": [
+        {
+          "version": "C2-BLINE5.0",
+          "url": "https://raw.githubusercontent.com/Twinstar-support/LightControl_Firmware/main/bplus_c2_vBLINE5.0.bin",
+          "release_date": "2026-12-15",
+          "notes": "TWINSTAR B+ (onboard B line): no boost, timer2 spectrum. App OTA blocked for B+"
         }
       ]
     }
